@@ -1,4 +1,5 @@
 # JupyterMCP - Jupyter Notebook Model Context Protocol Integration
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/jjsantos01/jupyter-notebook-mcp)](https://archestra.ai/mcp-catalog/jjsantos01__jupyter-notebook-mcp)
 
 JupyterMCP connects [Jupyter Notebook](https://jupyter.org/) to [Claude AI](https://claude.ai/chat) through the Model Context Protocol (MCP), allowing Claude to directly interact with and control Jupyter Notebooks. This integration enables AI-assisted code execution, data analysis, visualization, and more.
 
